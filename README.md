@@ -1,0 +1,2 @@
+# VortexMc
+server anarquia
